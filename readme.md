@@ -28,7 +28,7 @@ The **ChemSmileAI Mobile App** packages the full computational cheminformatics s
 
 ### Key Capabilities
 - **Direct Web Suite Integration:** Seamless web application rendering powered by `react-native-webview`.
-- **Native File Download Pipeline:** Full interception and streaming of generated cheminformatics files (`.csv`, `.sdf`, `.mol`, `.pdb`, `.png`, `.txt`) using `expo-file-system/legacy` and `expo-sharing`.
+- **Native File Download Pipeline:** Full interception and streaming of generated cheminformatics files (`.csv`, `.sdf`, `.mol`, `.pdf`, `.png`, `.jpeg`) using `expo-file-system/legacy` and `expo-sharing`.
 - **Multi-Format Form Interception:** Captures active submit buttons and dynamic Flask parameters in HTML forms, bypassing Android's isolated OS `DownloadManager` to prevent download failure toasts.
 - **Cache-Busted Exports:** Integrated request cache-busting ensures recalculations generate fresh, non-stale files on every download action.
 - **Custom Branded Startup:** Dark-themed native splash screen (`#0b0909`) powered by `expo-splash-screen` transitioning into a clean project intro screen.
