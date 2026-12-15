@@ -14,7 +14,7 @@ import { WebView } from 'react-native-webview';
 import * as FileSystem from 'expo-file-system/legacy';
 import * as Sharing from 'expo-sharing';
 
-const WEBSITE_URL = 'https://doornail-plant-jazz.ngrok-free.dev/'; 
+const WEBSITE_URL = 'https://chemsmileai.app/'; 
 const APP_TITLE = 'ChemSmileAI';
 const APP_DESCRIPTION = 'Molecular Analysis and Similarity Search Engine';
 const APP_SUBTITLE =
